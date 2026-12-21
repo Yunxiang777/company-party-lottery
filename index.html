@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ee">
+  <title>好事成雙｜尾牙投票與抽獎</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">春</span><span>好事成雙<small>2025 COMPANY PARTY</small></span></a><div class="top-note"><span class="live-dot"></span> 年度尾牙活動進行中</div></header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><div class="eyebrow"><span>✳</span> 一年辛苦了，今晚好好慶祝</div><h1>一起把好運<br><em>帶回家。</em></h1><p>投下你的一票，寫下今晚的期待。<br>下一個驚喜，說不定就是你的。</p><a class="hero-link" href="#vote">開始參與 <span>↘</span></a></div><div class="hero-art"><div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="coin coin-a">福</div><div class="coin coin-b">好</div><div class="coin coin-c">運</div><div class="hero-label">GOOD<br>THINGS<br>ARE COMING<span>✳</span></div></div><div class="hero-bottom"><span>01 — VOTE</span><span>02 — LUCKY DRAW</span><span>MAKE TONIGHT COUNT</span></div></section>
+    <section class="section vote-section" id="vote"><div class="section-heading"><div><div class="eyebrow">YOUR VOICE MATTERS <span>✳</span></div><h2>今晚你最期待？</h2></div><p>選一個最期待的環節，<br>讓我們知道你的心聲。</p></div><div class="vote-layout"><div class="vote-options" id="vote-options"></div><aside class="vote-result"><div class="result-head"><span>即時人氣</span><span class="live-dot"></span></div><div id="vote-results"></div><div class="result-foot">每人可投一票 · 投票結果即時更新</div></aside></div></section>
+    <section class="draw-section" id="draw"><div class="draw-inner"><div class="eyebrow">A LITTLE LUCK FOR YOU <span>✳</span></div><h2>下一位幸運兒，<br>會是誰呢？</h2><p>輸入參加者姓名，一起把好運送出去。</p><label class="names-label" for="names">參加名單 <span>每行一位，或用逗號分隔</span></label><textarea id="names" rows="4" placeholder="王小明&#10;陳美玲&#10;林大同"></textarea><div class="draw-controls"><button class="draw-button" id="draw-button">✳　抽出幸運兒 <span>↗</span></button><button class="text-button" id="reset-winners">清除中獎紀錄</button></div><div class="winner-card" id="winner-card" aria-live="polite"><span class="winner-icon">✳</span><div><small>AND THE WINNER IS</small><strong id="winner-name">好運正在路上</strong></div><span class="winner-count" id="winner-count">尚未抽獎</span></div></div><div class="draw-side"><div class="big-star">✳</div><span>LUCK<br>LOOKS<br>GOOD<br>ON YOU.</span><div class="draw-side-bottom">今晚的好運<br>由你開始。</div></div></section>
+    <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">春</span><span>好事成雙<small>2025 COMPANY PARTY</small></span></a><span>把每一份努力，都變成值得慶祝的事。</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </main>
+</body>
+</html>
